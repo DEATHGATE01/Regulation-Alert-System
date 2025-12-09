@@ -1,0 +1,27 @@
+# Core Framework
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-CORS==4.0.0
+
+# Web Scraping
+beautifulsoup4==4.12.2
+requests==2.31.0
+lxml==5.1.0
+
+# Database
+SQLAlchemy==2.0.23
+
+# Security
+Werkzeug==3.0.1
+
+# Data Processing (for analytics)
+pandas==2.2.0
+numpy==1.26.3
+
+# Utilities
+python-dotenv==1.0.0
+APScheduler==3.10.4
+
+# Development
+pytest==7.4.3
+pytest-flask==1.3.0
